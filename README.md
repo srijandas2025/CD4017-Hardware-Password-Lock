@@ -1,3 +1,7 @@
+
+
+
+
 # 🔐 Microcontrollerless CD4017 Keypad Password Unlock System
 
 A low-cost, purely hardware-based electronic combination lock designed using the **CD4017 CMOS Decade Counter IC**. This project replaces expensive microcontrollers and firmware with pure sequential digital logic, tactile switches, and steering diodes.
@@ -5,6 +9,9 @@ A low-cost, purely hardware-based electronic combination lock designed using the
 ---
 
 ## 📸 Project Gallery
+### Working Video 
+
+https://github.com/user-attachments/assets/bee87fff-bf91-41bf-a550-a48e04d8e21f
 
 ### Circuit Diagram
 ![Circuit Diagram](Microcontrollerless_KeyPad_Password_Unlock_System_Circuit_Diagram.jpeg)
